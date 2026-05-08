@@ -4,11 +4,10 @@
 Frontend Developer • UI/UX Designer • Creative Tech Enthusiast ✨
 </h3>
 
----
 
 <img align="right" alt="coding" width="280" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif">
 
-## 🌸 About Me
+## About Me
 
 - 🎓 Diploma in Computer Engineering  
 - ⚛️ Exploring React & React Native  
@@ -29,14 +28,7 @@ Frontend Developer • UI/UX Designer • Creative Tech Enthusiast ✨
 
 ## 📌 Featured Projects
 
-✨ NAILORA – UI/UX Nail Service Platform  
-🍔 Food Delivery Management System  
-🌌 APOD – NASA API Project  
-💰 Personal Finance Tracker  
-
----
-
-## 📊 GitHub Stats
+📊 GitHub Stats
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=underdographx&show_icons=true&theme=tokyonight" />
