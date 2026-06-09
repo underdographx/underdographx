@@ -1,51 +1,50 @@
-```md
 <h1 align="center">Hey there, I'm Anuja 👋</h1>
 
 <p align="center">
-  Frontend Developer • React Enthusiast • UI/UX Designer
+  Full Stack Developer • MERN Stack Developer • AI Enthusiast
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+MongoDB;Building+Scalable+Web+Applications;Always+Learning+New+Technologies" />
 </p>
 
 ---
 
 ## 💻 About Me
 
-- ⚛️ Frontend Developer passionate about building modern web applications
-- 🎨 UI/UX Designer focused on clean and intuitive user experiences
+- 🚀 Full Stack Developer passionate about building scalable web applications
+- ⚛️ Developing modern applications using React, Node.js, Express.js and MongoDB
+- 🔐 Interested in Authentication, APIs and Backend Development
 - 🤖 Exploring Artificial Intelligence and Machine Learning
-- 📱 Learning React Native for cross-platform app development
-- 🚀 Passionate about creating impactful digital products
+- 📱 Learning React Native for cross-platform mobile development
+- 🌱 Passionate about solving real-world problems through technology
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Languages
+
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,c,js,sql" />
 </p>
 
 ### Frontend
+
 <p>
   <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" />
 </p>
 
-### Backend
+### Backend & Database
+
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase" />
 </p>
 
-### Database
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,supabase" />
-</p>
+### Tools
 
-### Tools & Design
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
 </p>
 
 ---
@@ -53,23 +52,23 @@
 ## 🚀 Featured Projects
 
 ### 🌍 Traviva
-Full Stack Travel Booking Platform built using React, Node.js, Express.js, MongoDB, JWT Authentication and Razorpay integration.
+Full Stack Travel Booking Platform built using React, Node.js, Express.js, MongoDB, JWT Authentication and Razorpay Integration.
 
 ### 💰 Personal Finance Tracker
 Expense and budget management application with authentication and transaction tracking.
 
 ### 📚 ReadAura
-Reading Goals App built with React, Shadcn UI, React Router DOM and Local Storage.
+Reading Goals App built using React, Shadcn UI, React Router DOM and Local Storage.
 
-### 💅 Nailora
-UI/UX Design Project focused on service booking, modern interfaces and user experience.
+### 🍔 Food Delivery Management System
+Full Stack food ordering platform with user authentication and order management.
 
 ### 🌌 APOD NASA Explorer
-NASA API-based application that displays Astronomy Picture of the Day with interactive exploration features.
+NASA API-powered application displaying Astronomy Picture of the Day with interactive exploration features.
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=underdographx&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -84,7 +83,7 @@ NASA API-based application that displays Astronomy Picture of the Day with inter
 
 ## 🌐 Connect With Me
 
-<p>
+<p align="center">
   <a href="https://github.com/underdographx">GitHub</a> •
   <a href="https://www.linkedin.com/in/anuja-yadav-5392a6376">LinkedIn</a> •
   <a href="mailto:anuja013@gmail.com">Email</a>
@@ -93,6 +92,5 @@ NASA API-based application that displays Astronomy Picture of the Day with inter
 ---
 
 <p align="center">
-✨ Building Modern Web Experiences ✨
+✨ Building Modern Web Applications One Project at a Time ✨
 </p>
-```
